@@ -1,3 +1,3 @@
-Welcome to the bot-prefab wiki!
+# Welcome to the bot-prefab wiki!
 
-WIP: Guide on using MongoDB with the Mongoose package.
+**_WIP: Guide on using MongoDB with the Mongoose package._**
