@@ -12,5 +12,5 @@ Here you can enter a name for your database, the collection doesn't really matte
 Now, go back to the overview tab and click on **Connect**. They will ask you to set up a new user and whitelist an IP to allow access to the database. Once you've set up a user, we will need our Mongo URI to connect to the database.\
 **Connect your application**\
 ![](https://imgur.com/3IwzsUz.png)\
-Select the Node.js driver and the latest version, then copy the displayed URI, we will need this URI to connect to our database in the next chapter.
+Select the Node.js driver and the latest version, then copy the displayed URI, we will need this URI to connect to our database in the next chapter.\
 ![](https://imgur.com/iKFD1ax.png)\
